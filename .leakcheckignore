@@ -1,0 +1,2 @@
+# The tests build fake passwords in many ways on purpose.
+tests/*
